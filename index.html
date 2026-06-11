@@ -1,1 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 공부는?</title>
+    <style>
+        body {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="message">🔮폰 화면을 보니🔮</p>
+    <button onclick="showRandomMessage()">눌러서 확인하기</button>
 
+    <script>
+        function showRandomMessage() {
+            const messages = [
+                "영어 go",
+                "사회 go",
+                "과학 go",
+                "수학 let's go",
+                "국어 go"
+            ];
+            document.getElementById("message").innerText = messages[Math.floor(Math.random() * messages.length)];
+        }
+    </script>
+</body>
+</html>
